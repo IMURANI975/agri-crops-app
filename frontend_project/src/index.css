@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+body{
+    @apply bg-green-50
+}
+.LoginCard{
+    @apply p-4 bg-green-100 rounded-lg
+}
+.CreateCard{
+    @apply p-3 bg-green-100 rounded-lg ml-5
+}
+.input{
+    @apply w-full p-3 bg-gray-50 mt-3
+}
+.btn{
+    @apply cursor-pointer text-white rounded-lg w-full text-lg p-2 mt-3
+}
+.footer{
+    @apply bg-black text-white p-3 mt-4
+}
+.table{
+    @apply rounded-sm
+}
+.table_btn{
+    @apply cursor-pointer text-white rounded-lg w-full text-xs p-2
+}
